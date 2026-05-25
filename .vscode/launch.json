@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:fas2phy-linux}",
+            "name": "Debug fas2phy",
+            "target": "fas2phy",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug fas2phy"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:fas2phy-linux}",
+            "name": "Release fas2phy",
+            "target": "fas2phy",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release fas2phy"
+        }
+    ]
+}
