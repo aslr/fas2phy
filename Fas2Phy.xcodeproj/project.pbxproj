@@ -10,6 +10,9 @@
 		842616272FC79D7A007C568B /* fas2phy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842616242FC79D7A007C568B /* fas2phy.swift */; };
 		84415ED92F2C4E66009F1C53 /* ArgumentParser in Frameworks */ = {isa = PBXBuildFile; productRef = 84415ED82F2C4E66009F1C53 /* ArgumentParser */; };
 		84415EDA2F2C4F98009F1C53 /* Fas2Phy in CopyFiles */ = {isa = PBXBuildFile; fileRef = 84415ECB2F2C4E0F009F1C53 /* Fas2Phy */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		84A92244301197D4003CEA53 /* Common.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A92241301197D4003CEA53 /* Common.swift */; };
+		84A92245301197D4003CEA53 /* Phy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A92243301197D4003CEA53 /* Phy.swift */; };
+		84A92246301197D4003CEA53 /* Nex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A92242301197D4003CEA53 /* Nex.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -31,6 +34,9 @@
 		842616282FC79D90007C568B /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
 		842616292FC79DA1007C568B /* fas2phyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fas2phyTests.swift; sourceTree = "<group>"; };
 		84415ECB2F2C4E0F009F1C53 /* Fas2Phy */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Fas2Phy; sourceTree = BUILT_PRODUCTS_DIR; };
+		84A92241301197D4003CEA53 /* Common.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common.swift; sourceTree = "<group>"; };
+		84A92242301197D4003CEA53 /* Nex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nex.swift; sourceTree = "<group>"; };
+		84A92243301197D4003CEA53 /* Phy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phy.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -49,6 +55,9 @@
 			isa = PBXGroup;
 			children = (
 				842616242FC79D7A007C568B /* fas2phy.swift */,
+				84A92241301197D4003CEA53 /* Common.swift */,
+				84A92242301197D4003CEA53 /* Nex.swift */,
+				84A92243301197D4003CEA53 /* Phy.swift */,
 			);
 			path = fas2phy;
 			sourceTree = "<group>";
@@ -162,6 +171,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				84A92244301197D4003CEA53 /* Common.swift in Sources */,
+				84A92245301197D4003CEA53 /* Phy.swift in Sources */,
+				84A92246301197D4003CEA53 /* Nex.swift in Sources */,
 				842616272FC79D7A007C568B /* fas2phy.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
